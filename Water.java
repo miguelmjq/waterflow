@@ -30,7 +30,7 @@ class Water{
 		else {
 			if (u&&map[row-1][col]<h) {
 				System.out.println("u"+h);
-				flow = canFlowOff(map,row+1,col);
+				flow = canFlowOff(map,row-1,col);
 			}
 			if (d&&map[row+1][col]<h) {
 				System.out.println("d"+h);
@@ -38,11 +38,11 @@ class Water{
 			}
 			if (l&&map[row][col-1]<h) {
 				System.out.println("l"+h);
-				flow = canFlowOff(map,row+1,col);
+				flow = canFlowOff(map,row,col-1);
 			}
 			if (r&&map[row][col+1]<h) {
 				System.out.println("r"+h);
-				flow = canFlowOff(map,row+1,col);
+				flow = canFlowOff(map,row,col+1);
 			}
 		}
 		return flow;
